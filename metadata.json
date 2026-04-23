@@ -1,0 +1,6 @@
+{
+  "name": "FindGhanaHomes",
+  "description": "Luxury real estate and property management in Accra, Ghana. High-end listings, construction estimates, and architectural designs.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
